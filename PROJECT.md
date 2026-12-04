@@ -1,4 +1,4 @@
-Jaki problem rozwiązuje DevMonitor?
+Jaki problem rozwiązuje SysMonitor?
 -DevMonitor jest to projekt który ułatwia dostęp do monitorowania oraz diagnozowania wybranych usług i endpointów API,
 pozwala mierzyć czasy odpowiedźi oraz dostępność oraz analizować historię awarii.
 (AI w przyszłośći mogłoby dokonywać diagnostyki na podstawie analizy znanych informacji i dokumentacji wypisanej przy testach)
