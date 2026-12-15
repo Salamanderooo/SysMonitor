@@ -1,5 +1,8 @@
 from pydantic import BaseModel, Field, HttpUrl
 from typing import Literal
+
+#Configuration Model for HTTP requests
+#Sets validations and requirements, used directly in requirements
 class RequestConfig(BaseModel):
     method: Literal["GET", "POST", "PUT", "DELETE"]
     url: HttpUrl
