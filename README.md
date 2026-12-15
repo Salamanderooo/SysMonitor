@@ -19,6 +19,8 @@ SysMonitor is an early-stage Python project for exploring how to send and monito
 
 ## Planned work
 
+- Created Schem for response hanlder
+- Implement response_hanlder for the response.py 
 - Send a request to the configured URL and return useful response details.
 - Add automated tests for valid and invalid request configurations.
 - Record request results and response times.
