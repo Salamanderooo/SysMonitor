@@ -2,6 +2,7 @@
 #basically browser without browser  
 import httpx2
 from app.schemas.request import RequestConfig
+import time
 
 #creates asynchronous client outside of the function 
 client = httpx2.AsyncClient()
@@ -11,7 +12,8 @@ async def send_request(config: RequestConfig):
     #sends request to outside API
     #certain arguemnts are being taken from config model
     #await lets it wait for async operation to end
-    r = await client.request(
+    start = time.perf_counter()
+    response = await client.request(
         method = config.method,
         url= config.url,
         params= config.params,
@@ -19,6 +21,9 @@ async def send_request(config: RequestConfig):
         json= config.body,
         timeout= config.timeout
      )
-    return r
+    stop = time.perf_counter()
+    elapsed = stop - start
+    
+    return response, elapsed
     
     
