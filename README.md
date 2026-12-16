@@ -5,9 +5,12 @@ SysMonitor is an early-stage Python project for exploring how to send and monito
 ## Current status
 
 - A FastAPI application is set up with a `/requests/` route.
-- `RequestConfig` describes and validates request settings, including the HTTP method, URL, parameters, headers, body, and timeout.
+- `RequestConfig` describes and validates request settings, including the HTTP method, URL, parameters, headers, body, and timeout (Main request to the set point).
+- 'ResponseConfig' describes and validated response settings
 - An asynchronous HTTP client is being developed, but it is not connected to the route yet.
 - "requests" currently sends direct request to http_client 
+- created schems for response_handler 
+- in dev response 
 
 ## Project structure
 
@@ -19,8 +22,7 @@ SysMonitor is an early-stage Python project for exploring how to send and monito
 
 ## Planned work
 
-- Created Schem for response hanlder
-- Implement response_hanlder for the response.py 
+- Implement fully schems for response_handler
 - Send a request to the configured URL and return useful response details.
 - Add automated tests for valid and invalid request configurations.
 - Record request results and response times.
